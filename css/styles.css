@@ -5,31 +5,25 @@
 }
 
 body {
-    font-family: "Segoe UI", Tahoma, sans-serif;
-    background-color: #f9fafb;
-    color: #111827;
-    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
     display: flex;
     flex-direction: column;
+    min-height: 100vh;
 }
 
-header {
-    background-color: #ffffff;
-    border-bottom: 1px solid #e5e7eb;
-    padding: 1.2rem;
+header, footer {
+    background: #333;
+    color: #fff;
     text-align: center;
-}
-
-header h1 {
-    font-size: 1.5rem;
-    font-weight: 600;
+    padding: 1rem;
 }
 
 main {
     flex: 1;
-    max-width: 500px;
-    margin: 2rem auto;
     padding: 1rem;
+    max-width: 600px;
+    margin: auto;
 }
 
 .task-form form {
@@ -39,84 +33,42 @@ main {
 
 .task-form input {
     flex: 1;
-    padding: 0.6rem 0.8rem;
-    border: 1px solid #d1d5db;
-    border-radius: 6px;
-    font-size: 0.95rem;
-}
-
-.task-form input:focus {
-    outline: none;
-    border-color: #6366f1;
+    padding: 0.5rem;
 }
 
 .task-form button {
-    padding: 0.6rem 1rem;
-    background-color: #6366f1;
-    border: none;
-    border-radius: 6px;
-    color: #ffffff;
-    font-size: 0.9rem;
+    padding: 0.5rem 1rem;
     cursor: pointer;
-    transition: background 0.2s ease;
-}
-
-.task-form button:hover {
-    background-color: #4f46e5;
 }
 
 .task-list ul {
     list-style: none;
-    margin-top: 1.5rem;
+    margin-top: 1rem;
 }
 
 .task-list li {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    background-color: #ffffff;
-    padding: 0.75rem 0.8rem;
-    margin-bottom: 0.6rem;
-    border-radius: 8px;
-    border: 1px solid #e5e7eb;
-}
-
-.task-list li span {
-    flex: 1;
+    background: #fff;
+    padding: 0.5rem;
+    margin-bottom: 0.5rem;
+    border-radius: 4px;
 }
 
 .task-list li.completed {
-    background-color: #f3f4f6;
     text-decoration: line-through;
-    color: #6b7280;
+    opacity: 0.6;
 }
 
 .task-list button {
-    border: none;
-    background: none;
-    font-size: 1rem;
+    margin-left: 0.3rem;
     cursor: pointer;
-    margin-left: 0.4rem;
 }
 
-.task-list button:hover {
-    opacity: 0.7;
-}
-
-footer {
-    text-align: center;
-    padding: 0.8rem;
-    font-size: 0.8rem;
-    color: #6b7280;
-}
-
-/* Responsive */
-@media (max-width: 500px) {
-    main {
-        margin: 1rem;
-    }
-
-    header h1 {
-        font-size: 1.2rem;
+/* Responsive básico */
+@media (max-width: 600px) {
+    .task-form form {
+        flex-direction: column;
     }
 }
